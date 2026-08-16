@@ -1,0 +1,17 @@
+{
+  "number": 459,
+  "name": "flood-shelter-explorer",
+  "title": "Flood Shelter Explorer",
+  "niche": "shelter capacity and supplies planning",
+  "target_user": "community volunteers",
+  "primary_skill": "Python scenario analysis",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for shelter capacity and supplies planning.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain flood-shelter addresses shelter capacity and supplies planning; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 46,
+  "workflow_index": 9
+}
